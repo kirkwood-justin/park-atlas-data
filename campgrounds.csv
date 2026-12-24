@@ -162,7 +162,7 @@ cong,Bluff Campground,6,True,Tent sites|Cell reception,https://www.recreation.go
 crla,Lost Creek Campground,16,False,Tent sites,https://www.nps.gov/crla/planyourvisit/lost_creek.htm
 crla,Mazama Campground,216,True,Flush toilets|Showers|Potable water|Dump station|Camp store|Electric hookups,https://www.nps.gov/crla/planyourvisit/mazama_campground.htm
 crmo,Lava Flow Campground,42,False,Flush toilets|Potable water,https://www.nps.gov/crmo/planyourvisit/camping.htm
-cuga,Wilderness Road Campground,154,True,Flush toilets|Showers|Potable water|Dump station|Camp store|Electric hookups,
+cuga,Wilderness Road Campground,154,True,Flush toilets|Showers|Potable water|Dump station|Camp store|Electric hookups,https://www.nps.gov/cuga/planyourvisit/campgrounds.htm
 cuis,Sea Camp Campground,18,True,Flush toilets|Showers|Potable water|Tent sites|Cell reception,https://www.nps.gov/cuis/planyourvisit/seacamp.htm
 cuis,Stafford Beach Campground,10,True,Flush toilets|Showers|Potable water|Tent sites,https://www.nps.gov/cuis/planyourvisit/staffordbeach.htm
 cuis,Hickory Hill Wilderness Campsite,4,True,Potable water|Tent sites|Cell reception,https://www.nps.gov/cuis/planyourvisit/hickoryhill.htm
@@ -220,7 +220,7 @@ fiis,Watch Hill Campground,28,True,Flush toilets|Showers|Potable water|Camp stor
 fomr,The Colonies RV Travel Park & Country Store,35,True,Flush toilets|Showers|Potable water|Dump station|Camp store|Electric hookups,https://thecoloniesrvtravelpark.com
 gari,Gauley Tailwaters,18,False,Vault toilets|Cell reception,
 gate,Fort Wadsworth Campsite,7,True,Flush toilets|Showers|Potable water|Tent sites|Cell reception,
-gate,Sandy Hook Camp Ground,21,True,Flush toilets|Potable water|Tent sites|Cell reception,
+gate,Sandy Hook Camp Ground,21,True,Flush toilets|Potable water|Tent sites|Cell reception,https://www.nps.gov/gate/planyourvisit/camp-sandy-hook.htm
 gicl,Upper Scorpion Campground,12,False,Vault toilets|Potable water|Tent sites,https://www.nps.gov/gicl/planyourvisit/camping.htm
 gicl,Lower Scorpion Campground,7,False,Vault toilets|Potable water|RV friendly|Tent sites,https://www.nps.gov/gicl/planyourvisit/camping.htm
 glac,Fish Creek Campground,189,True,Flush toilets|Showers|Potable water|Dump station|Tent sites,
@@ -462,7 +462,7 @@ moja,Black Canyon Group and Equestrian Campground,2,True,Vault toilets|Potable w
 moja,Mid Hills Campground,26,True,Vault toilets,https://www.nps.gov/moja/planyourvisit/mid-hills-campground.htm
 mora,White River Campground,109,False,Flush toilets|Potable water|RV friendly|Tent sites,https://www.nps.gov/mora/planyourvisit/campgrounds.htm
 mora,Cougar Rock Campground,184,True,Flush toilets|Potable water|RV friendly|Tent sites,https://www.nps.gov/mora/planyourvisit/campgrounds.htm
-mora,Ohanapecosh Campground,192,True,Flush toilets|Potable water|RV friendly|Tent sites,https://www.nps.gov/mora/planyourvisit/campgrounds.htm
+mora,Ohanapecosh Campground,178,True,Flush toilets|Potable water|RV friendly|Tent sites,https://www.nps.gov/mora/planyourvisit/campgrounds.htm
 nabr,Natural Bridges Campground,13,True,Vault toilets,https://www.nps.gov/nabr/planyourvisit/camping.htm
 natr,"Jeff Busby Campground, Milepost 193.1",18,False,Flush toilets|Potable water|Cell reception,https://www.nps.gov/natr/planyourvisit/camping.htm
 natr,"Meriwether Lewis Campground, Milepost 385.9",32,False,Flush toilets|Potable water,https://www.nps.gov/places/meriwether-lewis-campground-milepost-385-9.htm
