@@ -77,7 +77,7 @@ care,Capitol Reef National Park,National Park,National Parks,UT,1388476,True,Fal
 cari,Cane River Creole National Historical Park,National Historical Park,Historical Parks,LA,11203,False,False,False,,3,31.65408447,-93.00131977,unit,True
 carl,Carl Sandburg Home National Historic Site,National Historic Site,Historic Sites,NC,94796,False,False,False,102,2,35.26815509,-82.45106258,unit,True
 casa,Castillo de San Marcos National Monument,National Monument,Monuments,FL,598070,False,False,True,84,2,29.89785701,-81.31217173,unit,False
-cato,Catoctin Mountain Park,Park,Other,MD,460857,False,False,False,134,0,39.65068457,-77.46417665,unit,True
+cato,Catoctin Mountain Park,Park,Other,MD,460857,False,False,False,134,1,39.65068457,-77.46417665,unit,True
 cave,Carlsbad Caverns National Park,National Park,National Parks,NM,410778,False,False,True,367,5,32.14089463,-104.5529688,unit,False
 cavo,Capulin Volcano National Monument,National Monument,Monuments,NM,89489,True,False,True,59,3,36.78171096,-103.9710427,unit,False
 cawo,Carter G. Woodson Home National Historic Site,National Historic Site,Historic Sites,DC,20,False,False,False,,0,38.91089286,-77.02431104,unit,True
@@ -90,7 +90,7 @@ chat,Chattahoochee River National Recreation Area,National Recreation Area,Recre
 chch,Chickamauga & Chattanooga National Military Park,National Military Park,Battlefields & Military Parks,GA|TN,971647,False,False,True,175,1,34.94317623,-85.28749537,unit,False
 chcu,Chaco Culture National Historical Park,National Historical Park,Historical Parks,NM,29816,True,False,True,149,1,36.03963414,-107.9560076,unit,False
 chic,Chickasaw National Recreation Area,National Recreation Area,Recreation Areas,OK,1877797,False,False,False,84,0,34.46050507,-97.00715669,unit,True
-chir,Chiricahua National Park,National Park,National Parks,AZ,70406,True,False,False,191,2,32.01214618,-109.341607,unit,True
+chir,Chiricahua National Park,National Park,National Parks,AZ,70406,True,False,False,191,3,32.01214618,-109.341607,unit,True
 chis,Channel Islands National Park,National Park,National Parks,CA,227186,False,False,False,354,2,33.98680093,-119.9112735,unit,True
 choh,Chesapeake & Ohio Canal National Historical Park,National Historical Park,Historical Parks,DC|MD|WV,4579704,False,False,True,181,4,39.000283692,-77.2481399539,unit,False
 chpi,Charles Pinckney National Historic Site,National Historic Site,Historic Sites,SC,23758,False,False,False,,0,32.84577392,-79.82487582,unit,True
@@ -105,9 +105,9 @@ colm,Colorado National Monument,National Monument,Monuments,CO,483436,False,Fals
 colo,Colonial National Historical Park,National Historical Park,Historical Parks,VA,1582994,False,False,True,262,1,37.22824435,-76.61998123,unit,False
 colt,Coltsville National Historical Park,National Historical Park,Historical Parks,CT,,False,False,False,,0,41.756169,-72.663338,related,False
 cong,Congaree National Park,National Park,National Parks,SC,287833,False,False,False,191,6,33.79187523,-80.74867805,unit,True
-coro,Coronado National Memorial,National Memorial,Memorials,AZ,179216,False,False,False,178,2,31.34900397,-110.2561574,unit,True
+coro,Coronado National Memorial,National Memorial,Memorials,AZ,179216,False,False,False,178,3,31.34900397,-110.2561574,unit,True
 cowp,Cowpens National Battlefield,National Battlefield,Battlefields & Military Parks,SC,175020,False,False,False,104,1,35.13160654,-81.80935433,unit,True
-crla,Crater Lake National Park,National Park,National Parks,OR,632242,False,False,True,210,2,42.94065854,-122.1338414,unit,False
+crla,Crater Lake National Park,National Park,National Parks,OR,632242,False,False,True,210,3,42.94065854,-122.1338414,unit,False
 crmo,Craters Of The Moon National Monument & Preserve,National Monument & Preserve,Preserves & Reserves,ID,260418,True,False,True,219,3,43.20345611,-113.4791609,unit,False
 cuga,Cumberland Gap National Historical Park,National Historical Park,Historical Parks,KY|TN|VA,765010,False,False,False,156,1,36.62503076,-83.6114083,unit,True
 cuis,Cumberland Island National Seashore,National Seashore,Seashores & Lakeshores,GA,60299,False,False,True,322,3,30.85857484,-81.45253575,unit,False
@@ -142,8 +142,8 @@ feha,Federal Hall National Memorial,National Memorial,Memorials,NY,66223,False,F
 fiis,Fire Island National Seashore,National Seashore,Seashores & Lakeshores,NY,305520,False,False,False,339,3,40.69668638,-73.00013462,unit,True
 fila,First Ladies National Historic Site,National Historic Site,Historic Sites,OH,8482,False,False,False,,0,40.79689857,-81.37579869,unit,True
 flfo,Florissant Fossil Beds National Monument,National Monument,Monuments,CO,63680,True,False,True,154,2,38.91260586,-105.2803396,unit,False
-flni,Flight 93 National Memorial,National Memorial,Memorials,PA,286079,False,False,False,,0,40.06061476,-78.89456905,unit,True
-fobo,Fort Bowie National Historic Site,National Historic Site,Historic Sites,AZ,8739,False,False,False,171,1,32.14925942,-109.451132,unit,True
+flni,Flight 93 National Memorial,National Memorial,Memorials,PA,286079,False,False,False,,1,40.06061476,-78.89456905,unit,True
+fobo,Fort Bowie National Historic Site,National Historic Site,Historic Sites,AZ,8739,False,False,False,171,2,32.14925942,-109.451132,unit,True
 fobu,Fossil Butte National Monument,National Monument,Monuments,WY,20626,False,False,False,154,1,41.85635223,-110.7624754,unit,True
 foda,Fort Davis National Historic Site,National Historic Site,Historic Sites,TX,35580,False,False,True,125,1,30.59930381,-103.8961904,unit,False
 fodo,Fort Donelson National Battlefield,National Battlefield,Battlefields & Military Parks,KY|TN,151151,False,False,False,177,2,36.49019078,-87.92445695,unit,True
@@ -180,7 +180,7 @@ gaar,Gates Of The Arctic National Park & Preserve,National Park & Preserve,Prese
 gari,Gauley River National Recreation Area,National Recreation Area,Recreation Areas,WV,213596,False,False,False,148,0,38.20614947,-81.00420836,unit,True
 gate,Gateway National Recreation Area,National Recreation Area,Recreation Areas,NY|NJ,7696939,False,False,False,363,5,40.56536246,-73.9171087,unit,True
 gegr,General Grant National Memorial,National Memorial,Memorials,NY,63152,False,False,False,,1,40.81332817,-73.96331542,unit,True
-gero,George Rogers Clark National Historical Park,National Historical Park,Historical Parks,IN,113397,False,False,False,,3,38.67912659,-87.53545212,unit,True
+gero,George Rogers Clark National Historical Park,National Historical Park,Historical Parks,IN,113397,False,False,False,,4,38.67912659,-87.53545212,unit,True
 gett,Gettysburg National Military Park,National Military Park,Battlefields & Military Parks,PA,730398,False,False,False,157,1,39.81557366,-77.23246758,unit,True
 gewa,George Washington Birthplace National Monument,National Monument,Monuments,VA,72072,False,False,False,150,2,38.19362603,-76.92079458,unit,True
 gicl,Gila Cliff Dwellings National Monument,National Monument,Monuments,NM,34438,False,False,False,148,3,33.22715258,-108.2706711,unit,True
@@ -196,7 +196,7 @@ grba,Great Basin National Park,National Park,National Parks,NV,161210,True,False
 grca,Grand Canyon National Park,National Park,National Parks,AZ,4430653,True,False,True,447,2,36.0001165336,-112.121516363,unit,False
 gree,Greenbelt Park,Park,Other,MD,130314,False,False,False,127,0,38.98328267,-76.89722133,unit,True
 greg,Great Egg Harbor River,Park Unit,Other,NJ,,False,False,False,,0,39.3042,-74.6497,unit,True
-grfa,Great Falls Park,Park,Other,VA,,False,False,True,181,2,38.98776107,-77.25128326,part,False
+grfa,Great Falls Park,Park,Other,VA,,False,False,True,181,3,38.98776107,-77.25128326,part,False
 grko,Grant-Kohrs Ranch National Historic Site,National Historic Site,Historic Sites,MT,23520,False,False,False,230,0,46.41358923,-112.7467024,unit,True
 grpo,Grand Portage National Monument,National Monument,Monuments,MN,85734,False,False,False,205,0,47.99294217,-89.75573031,unit,True
 grsa,Great Sand Dunes National Park & Preserve,National Park & Preserve,Preserves & Reserves,CO,432498,True,False,True,235,4,37.79256812,-105.5919572,unit,False
@@ -329,7 +329,7 @@ noco,North Country National Scenic Trail,National Scenic Trail,Trails,MI|MN|ND|N
 npnh,National Parks of New York Harbor,Park Unit,Other,NY,,False,False,False,,0,40.6632,-74.0451,related,True
 npsa,National Park of American Samoa,Park Unit,Other,AS,43258,False,False,False,45,1,-14.22865935,-169.8503777,unit,True
 obed,Obed Wild & Scenic River,Wild & Scenic River,Rivers & Riverways,TN,259989,True,False,False,,1,36.1056026037,-84.5979170501,unit,True
-ocmu,Ocmulgee Mounds National Historical Park,National Historical Park,Historical Parks,GA,112071,False,False,False,172,2,32.83816576,-83.60224853,unit,True
+ocmu,Ocmulgee Mounds National Historical Park,National Historical Park,Historical Parks,GA,112071,False,False,False,172,3,32.83816576,-83.60224853,unit,True
 okci,Oklahoma City National Memorial,National Memorial,Memorials,OK,,False,True,False,,1,35.473,-97.5171,affiliated,True
 olsp,Old Spanish National Historic Trail,National Historic Trail,Trails,AZ|CA|CO|NV|NM|UT,,False,False,False,,0,37.0791782514,-112.114693431,trail,True
 olym,Olympic National Park,National Park,National Parks,WA,3584187,False,False,True,263,5,47.80392754,-123.6663848,unit,False
@@ -338,7 +338,7 @@ oreg,Oregon National Historic Trail,National Historic Trail,Trails,ID|KS|MO|NE|O
 orpi,Organ Pipe Cactus National Monument,National Monument,Monuments,AZ,174623,True,False,True,275,4,32.03585543,-112.8573314,unit,False
 ovvi,Overmountain Victory National Historic Trail,National Historic Trail,Trails,NC|SC|TN|VA,,False,False,False,,0,35.14044,-81.377,trail,True
 oxhi,Oxon Cove Park & Oxon Hill Farm,Park Unit,Other,MD,,False,False,False,173,0,38.80578214,-77.01131457,part,True
-ozar,Ozark National Scenic Riverways,National Scenic Riverways,Rivers & Riverways,MO,1116835,False,False,False,167,5,37.13968894,-91.25709817,unit,True
+ozar,Ozark National Scenic Riverways,National Scenic Riverways,Rivers & Riverways,MO,1116835,False,False,False,167,4,37.13968894,-91.25709817,unit,True
 paal,Palo Alto Battlefield National Historical Park,National Historical Park,Historical Parks,TX,168550,False,False,False,146,0,26.02387351,-97.46296072,unit,True
 paav,Pennsylvania Avenue,Park Unit,Other,DC,115618,False,False,False,,0,38.89426856,-77.02506554,unit,True
 pagr,Paterson Great Falls National Historical Park,National Historical Park,Historical Parks,NJ,189721,False,False,False,,5,40.91584645,-74.18021494,unit,True
@@ -367,7 +367,7 @@ puhe,Puʻukoholā Heiau National Historic Site,National Historic Site,Historic S
 puho,Puʻuhonua o Hōnaunau National Historical Park,National Historical Park,Historical Parks,HI,371957,False,False,True,32,2,19.41268627,-155.9008789,unit,False
 pull,Pullman National Historical Park,National Historical Park,Historical Parks,IL,22367,False,False,False,,1,41.69429163,-87.60873824,unit,True
 rabr,Rainbow Bridge National Monument,National Monument,Monuments,UT,11404,True,False,False,41,1,37.0779,-110.9655,unit,True
-redw,Redwood National and State Parks,National and State Parks,Other,CA,1202480,False,False,False,309,2,41.37237268,-124.0318129,unit,True
+redw,Redwood National and State Parks,National and State Parks,Other,CA,1202480,False,False,False,309,1,41.37237268,-124.0318129,unit,True
 reer,Reconstruction Era National Historical Park,National Historical Park,Historical Parks,SC,23206,False,False,False,,0,32.3868598938,-80.6511077881,unit,True
 rich,Richmond National Battlefield Park,National Battlefield Park,Battlefields & Military Parks,VA,149545,False,False,False,155,0,37.48774472,-77.29107785,unit,True
 rigr,Rio Grande Wild & Scenic River,Wild & Scenic River,Rivers & Riverways,TX,120,False,False,True,,0,29.881,-102.3188,unit,False
@@ -397,13 +397,13 @@ sapu,Salinas Pueblo Missions National Monument,National Monument,Monuments,NM,32
 sara,Saratoga National Battlefield Park,National Battlefield Park,Battlefields & Military Parks,NY,119249,False,False,False,,0,42.99522612,-73.63386108,unit,True
 sari,Salt River Bay National Historical Park and Ecological Preserve,National Historical Park and Ecological Preserve,Preserves & Reserves,VI,12126,False,False,False,14,1,17.77908602,-64.75519348,unit,True
 scbl,Scotts Bluff National Monument,National Monument,Monuments,NE,182392,False,False,False,126,0,41.83464193,-103.7071351,unit,True
-seki,Sequoia & Kings Canyon National Parks,National Parks,National Parks,CA,2158128,False,False,True,212,4,36.71277299,-118.587429,unit,False
-semo,Selma To Montgomery National Historic Trail,National Historic Trail,Trails,AL,,False,False,False,,1,32.27082092,-86.72823702,trail,True
+seki,Sequoia & Kings Canyon National Parks,National Parks,National Parks,CA,2158128,False,False,True,212,5,36.71277299,-118.587429,unit,False
+semo,Selma To Montgomery National Historic Trail,National Historic Trail,Trails,AL,,False,False,False,,2,32.27082092,-86.72823702,trail,True
 shen,Shenandoah National Park,National Park,National Parks,VA,1682152,False,False,True,196,3,38.49236644,-78.46907715,unit,False
 shil,Shiloh National Military Park,National Military Park,Battlefields & Military Parks,TN|MS,346955,False,False,False,186,0,35.13850907,-88.3421072,unit,True
 sitk,Sitka National Historical Park,National Historical Park,Historical Parks,AK,332964,False,False,False,182,0,57.04718173,-135.3156876,unit,True
 slbe,Sleeping Bear Dunes National Lakeshore,National Lakeshore,Seashores & Lakeshores,MI,1601747,False,False,True,238,2,44.92844962,-86.02706591,unit,False
-spar,Springfield Armory National Historic Site,National Historic Site,Historic Sites,MA,13934,False,False,False,,1,42.1086368,-72.57967415,unit,True
+spar,Springfield Armory National Historic Site,National Historic Site,Historic Sites,MA,13934,False,False,False,,0,42.1086368,-72.57967415,unit,True
 spra,Springfield 1908 Race Riot National Monument,National Monument,Monuments,IL,,False,False,False,,0,39.8027,-89.6422,unit,True
 stea,Steamtown National Historic Site,National Historic Site,Historic Sites,PA,60844,False,False,False,,0,41.40757521,-75.67037255,unit,True
 stge,Ste. Geneviève National Historical Park,National Historical Park,Historical Parks,MO,16525,False,False,False,,0,37.9792171421,-90.0432157516,unit,True
@@ -447,7 +447,7 @@ vive,Vietnam Veterans Memorial,Park Unit,Other,DC,4848112,False,False,False,,0,3
 voya,Voyageurs National Park,National Park,National Parks,MN,206326,True,False,False,235,0,48.48370609,-92.8382913,unit,True
 waba,Washita Battlefield National Historic Site,National Historic Site,Historic Sites,OK,11048,False,False,False,7,1,35.62083963,-99.70445143,unit,True
 waca,Walnut Canyon National Monument,National Monument,Monuments,AZ,153317,True,False,True,108,1,35.16822994,-111.5024239,unit,False
-waco,Waco Mammoth National Monument,National Monument,Monuments,TX,91678,False,False,False,,0,31.60465887,-97.17606143,unit,True
+waco,Waco Mammoth National Monument,National Monument,Monuments,TX,91678,False,False,False,,1,31.60465887,-97.17606143,unit,True
 wamo,Washington Monument,Park Unit,Other,DC,204489,False,True,False,,1,38.88948,-77.035207,unit,True
 wapa,War In The Pacific National Historical Park,National Historical Park,Historical Parks,GU,397733,False,False,False,29,1,13.43795691,144.6922461,unit,True
 waro,Washington-Rochambeau Revolutionary Route National Historic Trail,National Historic Trail,Trails,MA|RI|CT|NY|NJ|PA|DE|MD|VA|DC,,False,False,False,,1,40.0958204557,-74.8563515109,trail,True
